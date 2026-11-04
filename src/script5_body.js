@@ -4,7 +4,7 @@
 const SHEET_ID = "";
 
 __FALLBACK__
-FALLBACK.Tabulka=[[1,"Bílá dáma",7,7,0,0,"60:13",14],[2,"Joga Bolíto",7,5,0,2,"46:12",10],[3,"Halandovo kladivo FK",6,5,0,1,"31:13",10],[4,"Milion plus xG",6,4,0,2,"34:10",8],[5,"Kung Funited",7,3,2,2,"20:16",8],[6,"Lobotomici",6,2,2,2,"17:20",6],[7,"Kopačky na pivu",7,3,0,4,"24:32",6],[8,"Medfúci",6,2,2,2,"14:22",6],[9,"Páni pivsonů FC",7,2,1,4,"8:28",5],[10,"Příkopy FC",7,2,0,5,"18:23",4],[11,"Prague Underground",7,0,2,5,"7:44",2],[12,"G Yetti Maniacs",7,0,1,6,"4:50",1]]
+FALLBACK.Tabulka=[[1,"Bílá dáma",8,8,0,0,"72:13",16],[2,"Joga Bolíto",8,6,0,2,"50:13",12],[3,"Halandovo kladivo FK",7,6,0,1,"36:14",12],[4,"Kung Funited",8,4,2,2,"26:21",10],[5,"Milion plus xG",7,4,0,3,"35:14",8],[6,"Lobotomici",7,3,2,2,"19:21",8],[7,"Páni pivsonů FC",8,3,1,4,"14:29",7],[8,"Kopačky na pivu",8,3,0,5,"29:38",6],[9,"Medfúci",7,2,2,3,"15:27",6],[10,"Příkopy FC",8,2,0,6,"19:29",4],[11,"Prague Underground",8,0,2,6,"7:56",2],[12,"G Yetti Maniacs",8,0,1,7,"5:52",1]]
   .map(([Poradi,Tym,Z,V,R,P,Skore,Body])=>({Poradi,Tym,Z,V,R,P,Skore,Body}));
 
 /* ===== Texty CZ / EN ===== */
